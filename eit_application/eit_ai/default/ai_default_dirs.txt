@@ -1,0 +1,7 @@
+Dictionary form:
+{"Matlab datasets": "C:/Chen/EIT/eit_ai/datasets", "AI Models": "C:/Chen/EIT/eit_ai/outputs"}
+
+
+Single attributes:
+Matlab datasets =  C:/Chen/EIT/eit_ai/datasets,
+AI Models = C:/Chen/EIT/eit_ai/outputs,
