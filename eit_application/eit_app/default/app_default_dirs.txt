@@ -1,0 +1,10 @@
+Dictionary form:
+{"Measurement Sets": "C:/Chen/EIT/eit_application/measurements", "Snapshot": "C:/Chen/EIT/eit_application/snapshots", "Export": "C:/Chen/EIT/eit_application/export", "EIT Model": "C:/Chen/EIT/eit_application/eit_model", "Chips": "C:/Chen/EIT/eit_application/chip_design"}
+
+
+Single attributes:
+Measurement Sets = C:/Chen/EIT/eit_application/measurements,
+Snapshot = C:/Chen/EIT/eit_application/snapshots,
+Export = C:/Chen/EIT/eit_application/export,
+EIT Model = C:/Chen/EIT/eit_application/eit_model,
+Chips = C:/Chen/EIT/eit_application/chip_design,
